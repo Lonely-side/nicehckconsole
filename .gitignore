@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# PyInstaller / build outputs
+build/
+build_fast/
+dist/
+dist_fast/
+*.spec
+*.manifest
+*.toc
+*.exe
+
+# Runtime data
+settings.json
+error.log
+selftest.txt
+runtime/
+*.log
+
+# Reference material (not distributed)
+nicehck-2-3-8.apk
+nicehck-2-3-8/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

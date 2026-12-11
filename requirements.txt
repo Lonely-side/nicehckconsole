@@ -1,0 +1,6 @@
+# 运行本项目不需要任何第三方依赖（仅 Python 标准库）。
+# 源码运行：python main.py
+#
+# 仅重新打包 exe 时需要：
+#   pip install pyinstaller
+# 然后运行 build_exe.bat（单文件）或 build_onedir.bat（免解压快速版）。
